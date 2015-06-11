@@ -4,7 +4,7 @@ Note that all the id fields should have proper prefixes. It's a good practice to
 
 Not all built-in fields have been 100% documented, so please see the example file for additional details.
 
-*Note, {BU} designates a BU-specific addition.
+_*Note: {BU} designates a BU-specific addition._
 
 ## Types:
 1. [`title`](#title) An arbitrary title field *
