@@ -4,8 +4,6 @@ Note that all the id fields should have proper prefixes. It's a good practice to
 
 Not all built-in fields have been 100% documented, so please see the example file for additional details.
 
-_*Note: {BU} designates a BU-specific addition._
-
 ## Types:
 1. [`title`](#title) An arbitrary title field *
 1. [`text`](#text)
@@ -39,15 +37,21 @@ _*Note: {BU} designates a BU-specific addition._
 1. [`file_list`](#file_list) Image/File list upload
 1. [`oembed`](#oembed) Converts oembed urls (instagram, twitter, youtube, etc. [oEmbed in the Codex](https://codex.wordpress.org/Embeds))
 1. [`group`](#group) Hybrid field that supports adding other fields as a repeatable group. *
-1. [`linkpicker`] (#linkpicker) {BU}
+
+## BU Additional Types:
+1. [`linkpicker`] (#linkpicker)
 
 
-#### More Info
+## More Info:
 * [Create your own field type](https://github.com/WebDevStudios/CMB2/wiki/Adding-your-own-field-types)
 * [Common field parameters shared by all fields](#common-field-parameters)
 
+## Legend:
 \* Not available as a repeatable field  
 † Use `file_list` for repeatable  
+
+
+***
 
 ### `title`
 ____
@@ -800,7 +804,7 @@ foreach ( (array) $entries as $key => $entry ) {
 
 ### `linkpicker`
 ____
-{BU} Link picker modal. Example:
+Link picker (modal). Example:
 
 ```php
 $cmb->add_field( array(
