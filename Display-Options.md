@@ -1,10 +1,7 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
-
 - [Limit to specific post types](#limit-to-specific-post-types)
 - [Limit to specific IDs](#limit-to-specific-ids)
 - [Limit to specific page templates](#limit-to-specific-page-templates)
+- [Limit to front page](#limit-to-front-page) (BU Addition)
 - [More Show On Filters](#more-show-on-filters)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -73,6 +70,22 @@ This will limit it to the page template with the file name `template-contact.php
 		'title'        => 'Contact Information',
 		'object_types' => array( 'page' ), // post type
 		'show_on'      => array( 'key' => 'page-template', 'value' => 'template-contact.php' ),
+		'context'      => 'normal', //  'normal', 'advanced', or 'side'
+		'priority'     => 'high',  //  'high', 'core', 'default' or 'low'
+		'show_names'   => true, // Show field names on the left
+	) );
+```
+
+### Limit to front page
+
+This will limit it to the page set as 'front page' in Settings > Reading.
+
+```php
+	$cmb = new_cmb2_box( array(
+		'id'           => 'contact-information',
+		'title'        => 'Contact Information',
+		'object_types' => array( 'page' ), // post type
+		'show_on'      => array( 'key' => 'front-page' ),
 		'context'      => 'normal', //  'normal', 'advanced', or 'side'
 		'priority'     => 'high',  //  'high', 'core', 'default' or 'low'
 		'show_names'   => true, // Show field names on the left
