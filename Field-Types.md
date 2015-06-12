@@ -40,7 +40,7 @@ Not all built-in fields have been 100% documented, so please see the example fil
 
 ## BU Additional Types:
 1. [`linkpicker`] (#linkpicker)
-
+1. [`postchooser`] (#postchooser)
 
 ## More Info:
 * [Create your own field type](https://github.com/WebDevStudios/CMB2/wiki/Adding-your-own-field-types)
@@ -818,6 +818,34 @@ $cmb->add_field( array(
 
 ##### CSS Field Class:
 `cmb-type-linkpicker`
+
+
+### `postchooser`
+____
+Post Chooser (modal). Displays title of chosen page or '[Select New]'. Clicking that opens a modal with:
+
+1. A dropdown of the 10 most recently published {post type}
+1. A typeahead search of the {post type}
+1. A remove selection button
+1. A confirm selection button
+
+Example:
+
+```php
+$cmb->add_field( array(
+	'name'    => 'Test Post Chooser',
+	'desc'    => 'field description (optional)',
+	'id'      => 'wiki_test_postchooser',
+	'type'    => 'postchooser',
+	'options' => array (
+		'post_type' => array ( 'post' )
+        )
+) );
+```
+
+##### CSS Field Class:
+`cmb-type-postchooser`
+
 
 
 ## Custom Field Types
