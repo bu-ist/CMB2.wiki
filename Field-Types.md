@@ -742,6 +742,7 @@ $group_field_id = $cmb->add_field( array(
 		'add_button'    => __( 'Add Another Entry', 'cmb' ),
 		'remove_button' => __( 'Remove Entry', 'cmb' ),
 		'sortable'      => true, // beta
+		'rows_limit'    => 3 // (BU Addition)
 	),
 ) );
 
