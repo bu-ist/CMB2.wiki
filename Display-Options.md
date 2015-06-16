@@ -64,6 +64,7 @@ The type of show_on filter (key) is "id" and the value for that filter is an arr
 
 This will limit it to the page template with the file name `template-contact.php`. If you want to include it on multiple page templates, put them all in an array like in the above example.
 
+If your page template is in a folder such as /page-templates/ set the value to "page-templates/template-name.php"
 ```php
 	$cmb = new_cmb2_box( array(
 		'id'           => 'contact-information',
