@@ -43,7 +43,7 @@ Not all built-in fields have been 100% documented, so please see the example fil
 1. [`postchooser`] (#postchooser)
 
 ## More Info:
-* [Create your own field type](https://github.com/WebDevStudios/CMB2/wiki/Adding-your-own-field-types)
+* [Create your own field type](wiki/Adding-your-own-field-types)
 * [Common field parameters shared by all fields](#common-field-parameters)
 
 ## Legend:
@@ -556,7 +556,7 @@ Inline checkboxes with taxonomy terms.
 * `'select_all_button' => false`, Setting to false disables the 'Select All' button
 
 ##### Notes
-To retrieve the values from the taxonomy fields, use `get_the_terms`, not `get_post_meta`, etc. The taxonomy fields are not intended to provide an arbitrary list of terms to pick from, but are intended to be a replacement for the default taxonomy meta-boxes. I.e. they are meant to set the taxonomy terms on an object, and will not save as a meta value. Any other use of these types will be hacky and/or buggy. Suggest looking at building a custom field type instead - [Example](https://github.com/WebDevStudios/CMB2/wiki/Tips-&-Tricks#a-dropdown-for-taxonomy-terms-which-does-not-set-the-term-on-the-post).
+To retrieve the values from the taxonomy fields, use `get_the_terms`, not `get_post_meta`, etc. The taxonomy fields are not intended to provide an arbitrary list of terms to pick from, but are intended to be a replacement for the default taxonomy meta-boxes. I.e. they are meant to set the taxonomy terms on an object, and will not save as a meta value. Any other use of these types will be hacky and/or buggy. Suggest looking at building a custom field type instead - [Example](wiki/Tips-&-Tricks#a-dropdown-for-taxonomy-terms-which-does-not-set-the-term-on-the-post).
 
 
 ### `wysiwyg`

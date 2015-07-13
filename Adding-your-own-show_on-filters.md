@@ -1,4 +1,4 @@
-A 'show_on' filter is any arbitrary filter that limits where the metabox is shown. As described in [Display Options](https://github.com/WebDevStudios/CMB2/wiki/Display-Options), there's currently two built-in. You can limit a metabox to certain page IDs, or to certain page templates.
+A 'show_on' filter is any arbitrary filter that limits where the metabox is shown. As described in [Display Options](wiki/Display-Options), there's currently two built-in. You can limit a metabox to certain page IDs, or to certain page templates.
 
 If you'd like to create your own show_on filter, all you have to do is hook into `cmb2_show_on`.
 
@@ -34,7 +34,7 @@ Let's say you wanted to build a filter that allowed a metabox to show up everywh
 /**
  * Exclude metabox on specific IDs
  * @author Bill Erickson
- * @link https://github.com/WebDevStudios/CMB2/wiki/Adding-your-own-show_on-filters
+ * @link wiki/Adding-your-own-show_on-filters
  *
  * @param bool $display
  * @param array $meta_box
@@ -167,7 +167,7 @@ This allows you to specify one or more taxonomies, and for each taxonomy one or 
 /**
  * Taxonomy show_on filter
  * @author Bill Erickson
- * @link https://github.com/WebDevStudios/CMB2/wiki/Adding-your-own-show_on-filters
+ * @link wiki/Adding-your-own-show_on-filters
  *
  * @param bool $display
  * @param array $metabox
@@ -227,7 +227,7 @@ This allows you to specify one or more parent page ids and the metabox will only
 /**
  * Metabox for Children of Parent ID
  * @author Kenneth White (GitHub: sprclldr)
- * @link https://github.com/WebDevStudios/CMB2/wiki/Adding-your-own-show_on-filters
+ * @link wiki/Adding-your-own-show_on-filters
  *
  * @param bool $display
  * @param array $meta_box
@@ -284,7 +284,7 @@ This is similar to the built-in 'id' show_on filter, but it lets you specify the
 /**
  * Metabox for Page Slug
  * @author Tom Morton
- * @link https://github.com/WebDevStudios/CMB2/wiki/Adding-your-own-show_on-filters
+ * @link wiki/Adding-your-own-show_on-filters
  *
  * @param bool $display
  * @param array $meta_box
@@ -331,7 +331,7 @@ This shows only if a static page is set and you're editing it.
 /**
  * Include metabox on front page
  * @author Ed Townend
- * @link https://github.com/WebDevStudios/CMB2/wiki/Adding-your-own-show_on-filters
+ * @link wiki/Adding-your-own-show_on-filters
  *
  * @param bool $display
  * @param array $meta_box
@@ -377,7 +377,7 @@ Metaboxes show based on user capability.
 /**
  * Show metaboxes to users with specified capabilities
  * @author Missy Cook
- * @link https://github.com/WebDevStudios/CMB2/wiki/Adding-your-own-show_on-filters
+ * @link wiki/Adding-your-own-show_on-filters
  *
  * @param bool $display
  * @param array $meta_box
@@ -407,7 +407,7 @@ Shows up on a page using a specific template. Use the template's slug. (e.g. tem
 /**
  * Metabox for Page Template
  * @author Kenneth White
- * @link https://github.com/WebDevStudios/CMB2/wiki/Adding-your-own-show_on-filters
+ * @link wiki/Adding-your-own-show_on-filters
  *
  * @param bool $display
  * @param array $meta_box
@@ -452,7 +452,7 @@ Will display if the current logged-in user's user-role is whitelisted. Props [@M
 /**
  * Display metabox for only certain user roles.
  * @author @Mte90
- * @link   https://github.com/WebDevStudios/CMB2/wiki/Adding-your-own-show_on-filters
+ * @link   wiki/Adding-your-own-show_on-filters
  *
  * @param  bool  $display  Whether metabox should be displayed or not.
  * @param  array $meta_box Metabox config array
@@ -496,7 +496,7 @@ Will show the metabox if the post meta matches the provided value.
 /**
  * Show metabox if post meta equals provided value
  * @author Tanner Moushey
- * @link https://github.com/WebDevStudios/CMB2/wiki/Adding-your-own-show_on-filters
+ * @link wiki/Adding-your-own-show_on-filters
  *
  * @param bool $display
  * @param array $meta_box
