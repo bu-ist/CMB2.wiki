@@ -838,7 +838,7 @@ $cmb->add_field( array(
 	'id'      => 'wiki_test_postchooser',
 	'type'    => 'postchooser',
 	'options' => array (
-		'post_type' => array ( 'post' )
+		'post_types' => array ( 'post' )
         )
 ) );
 ```
