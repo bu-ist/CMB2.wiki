@@ -1,0 +1,1 @@
+Additional Customizations added for BU are documented at https://github.com/bu-ist/bu-cmb2-customizations.
